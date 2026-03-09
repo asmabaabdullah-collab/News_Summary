@@ -9,7 +9,7 @@ DEFAULT_CHAT_MODEL = os.getenv("OPENAI_MODEL", "gpt-4.1-mini")
 def get_client() -> OpenAI:
     api_key = os.getenv("OPENAI_API_KEY")
     if not api_key:
-        raise ValueError("OPENAI_API_KEY is missing. Add it to your environment or Streamlit secrets.")
+        raise ValueError("OPENAI_API_KEY is missing")
     return OpenAI(api_key=api_key)
 
 
